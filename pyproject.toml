@@ -1,0 +1,18 @@
+[project]
+name = "scope-kaleidoscope"
+version = "0.1.0"
+description = "Mirror-segment kaleidoscope effect for Daydream Scope"
+readme = "README.md"
+requires-python = ">=3.12"
+license = "MIT"
+dependencies = []
+
+[project.entry-points."scope"]
+scope_kaleidoscope = "scope_kaleidoscope"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/scope_kaleidoscope"]
